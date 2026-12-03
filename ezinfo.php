@@ -19,6 +19,7 @@ class bccleanuprssInfo
             'Copyright' => "Copyright (C) 1999 - 2011 <a href='http://brookinsconsulting.com/'>Brookins Consulting</a>",
             'Author' => "Brookins Consulting",
 	        'Credit' => "<a href='www.linkedin.com/in/bgamrat'>Betsy Gamrat</a>, <a href='http://www.mugo.ca/'>Peter Kung</a>, <a href='http://granitehorizon.com/'>Granite Horizon</a>",
+            'Official status' => 'Approved',
             'Version' => '0.0.19' );
     }
 }
